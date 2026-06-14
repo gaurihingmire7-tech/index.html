@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       stud=[
+        {
+            name:"gauri",
+            rollno:20
+        },
+        {
+            name:"srushti",
+            rollno:13
+        },
+        {
+            name:"samiksha",
+            rollno:14
+        }
+       ];
+       stud[1].name;  
+       console.log(stud)
+    </script>
+    <script>
+        stud={
+            name:"gauri",
+            rollno:20,
+            greet:function(){
+                document.write(this.name);
+            }
+        }
+        stud.greet()
+    </script>
+    <script>
+        stud={
+            stud1:{
+                name:"gauri",
+                rollno:20,
+                subject:["maths","science","marati","english","sankrut"],
+                marks:["90","70","60","75","85"]
+            },
+            stud2:{
+                name:"srushti",
+                rollno:13,
+                subject:["maths","science","marati","english","sankrut"],
+                marks:["90","70","60","75","85"]
+            },
+            stud3:{
+                name:"samiksha",
+                rollno:14,
+                subject:["maths","science","marati","english","sankrut"]
+            },
+        }
+        document.write(stud.stud1.marks[2]);
+    </script>
+</body>
+</html>
